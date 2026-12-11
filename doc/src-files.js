@@ -1,2 +1,2 @@
-createSrcSidebar('[["Echo",["",[["Queue",[],["StealingQueue.rs","mod.rs"]],["Scheduler",[],["Scheduler.rs","SchedulerBuilder.rs","Worker.rs","mod.rs"]],["Task",[],["Priority.rs","Task.rs","mod.rs"]]],["Library.rs"]]]]');
-//{"start":19,"fragment_lengths":[197]}
+createSrcSidebar('[["Echo",["",[["Queue",[["StealingQueue",[],["Context.rs","Share.rs"]]],["Prioritized.rs","Priority.rs","StealingQueue.rs"]],["Scheduler",[],["Builder.rs","Concurrency.rs","Worker.rs"]],["Task",[],["Operation.rs","Priority.rs"]]],["Library.rs","Queue.rs","Scheduler.rs","Task.rs"]]]]');
+//{"start":19,"fragment_lengths":[281]}

@@ -1,2 +1,2 @@
-window.ALL_CRATES = ["Echo"];
-//{"start":21,"fragment_lengths":[6]}
+window.ALL_CRATES = [{"c":"Echo"}];
+//{"start":21,"fragment_lengths":[12]}
