@@ -1,2 +1,0 @@
-createSrcSidebar('[["Echo",["",[["Queue",[["StealingQueue",[],["Context.rs","Share.rs"]]],["Prioritized.rs","Priority.rs","StealingQueue.rs"]],["Scheduler",[],["Builder.rs","Concurrency.rs","Worker.rs"]],["Task",[],["Operation.rs","Priority.rs"]]],["Assembly.rs","Library.rs","Queue.rs","Scheduler.rs","Task.rs"]]]]');
-//{"start":19,"fragment_lengths":[295]}
