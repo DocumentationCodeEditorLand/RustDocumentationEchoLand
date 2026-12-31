@@ -1,1 +1,1 @@
-window.SIDEBAR_ITEMS = {"mod":["Context","Create","Share","Submit","Wake"],"struct":["Struct"]};
+window.SIDEBAR_ITEMS = {"mod":["Context","Create","Share","Submit","Wake"],"struct":["QueueStealingQueue"]};

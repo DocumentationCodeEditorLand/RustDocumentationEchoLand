@@ -1,1 +1,1 @@
-window.SIDEBAR_ITEMS = {"mod":["Create","ImplPrioritized","Operation","Priority"],"struct":["Struct"]};
+window.SIDEBAR_ITEMS = {"mod":["Create","ImplPrioritized","Operation","Priority"],"struct":["EchoTaskRow"]};

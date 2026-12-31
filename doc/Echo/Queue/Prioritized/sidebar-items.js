@@ -1,1 +1,1 @@
-window.SIDEBAR_ITEMS = {"trait":["Trait"]};
+window.SIDEBAR_ITEMS = {"trait":["QueuePrioritized"]};

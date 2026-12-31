@@ -1,1 +1,1 @@
-window.SIDEBAR_ITEMS = {"mod":["Create","Execute","Guarded","NextTask","Run","StealLevel"],"struct":["Struct"]};
+window.SIDEBAR_ITEMS = {"mod":["Create","Execute","Guarded","NextTask","Run","StealLevel"],"struct":["SchedulerWorker"]};

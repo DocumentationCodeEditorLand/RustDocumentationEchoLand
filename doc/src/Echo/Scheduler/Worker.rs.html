@@ -27,9 +27,9 @@
 <a href=#27 id=27 data-nosnippet>27</a>//!   with a warning.
 <a href=#28 id=28 data-nosnippet>28</a>
 <a href=#29 id=29 data-nosnippet>29</a>/// One worker thread's loop over the queue.
-<a href=#30 id=30 data-nosnippet>30</a></span><span class="kw">pub struct </span>Struct {
+<a href=#30 id=30 data-nosnippet>30</a></span><span class="kw">pub struct </span>SchedulerWorker {
 <a href=#31 id=31 data-nosnippet>31</a>	<span class="doccomment">/// This worker's own deques and its view of the shared half.
-<a href=#32 id=32 data-nosnippet>32</a>	</span>Context:Context::Struct&lt;Task::Struct&gt;,
+<a href=#32 id=32 data-nosnippet>32</a>	</span>Context:Context::StealingQueueContextRow&lt;Task::EchoTaskRow&gt;,
 <a href=#33 id=33 data-nosnippet>33</a>
 <a href=#34 id=34 data-nosnippet>34</a>	<span class="doccomment">/// The flag shared with the pool; `false` means stop.
 <a href=#35 id=35 data-nosnippet>35</a>	</span>IsRunning:Arc&lt;AtomicBool&gt;,

@@ -1,1 +1,1 @@
-window.SIDEBAR_ITEMS = {"mod":["Steal"],"struct":["Struct"]};
+window.SIDEBAR_ITEMS = {"mod":["Steal"],"struct":["StealingQueueContextRow"]};

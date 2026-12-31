@@ -18,7 +18,7 @@
 <a href=#18 id=18 data-nosnippet>18</a>//!   context is moved, never cloned.
 <a href=#19 id=19 data-nosnippet>19</a>
 <a href=#20 id=20 data-nosnippet>20</a>/// Everything one worker thread needs to run.
-<a href=#21 id=21 data-nosnippet>21</a></span><span class="kw">pub struct </span>Struct&lt;TTask&gt; {
+<a href=#21 id=21 data-nosnippet>21</a></span><span class="kw">pub struct </span>StealingQueueContextRow&lt;TTask&gt; {
 <a href=#22 id=22 data-nosnippet>22</a>	<span class="doccomment">/// The worker's index, used to avoid stealing from itself.
 <a href=#23 id=23 data-nosnippet>23</a>	</span><span class="kw">pub </span>Identifier:usize,
 <a href=#24 id=24 data-nosnippet>24</a>
@@ -26,7 +26,7 @@
 <a href=#26 id=26 data-nosnippet>26</a>	</span><span class="kw">pub </span>Local:(Worker&lt;TTask&gt;, Worker&lt;TTask&gt;, Worker&lt;TTask&gt;),
 <a href=#27 id=27 data-nosnippet>27</a>
 <a href=#28 id=28 data-nosnippet>28</a>	<span class="doccomment">/// The components shared by every worker.
-<a href=#29 id=29 data-nosnippet>29</a>	</span><span class="kw">pub </span>Share:Arc&lt;Share::Struct&lt;TTask&gt;&gt;,
+<a href=#29 id=29 data-nosnippet>29</a>	</span><span class="kw">pub </span>Share:Arc&lt;Share::StealingQueueShare&lt;TTask&gt;&gt;,
 <a href=#30 id=30 data-nosnippet>30</a>}
 <a href=#31 id=31 data-nosnippet>31</a>
 <a href=#32 id=32 data-nosnippet>32</a><span class="kw">pub mod </span>Steal;

@@ -8,14 +8,14 @@
 <a href=#8 id=8 data-nosnippet>8</a>//!
 <a href=#9 id=9 data-nosnippet>9</a>//! - Accepts only a `Send + 'static` future with `Output = ()`.
 <a href=#10 id=10 data-nosnippet>10</a>
-<a href=#11 id=11 data-nosnippet>11</a></span><span class="kw">impl </span>Struct {
+<a href=#11 id=11 data-nosnippet>11</a></span><span class="kw">impl </span>EchoTaskRow {
 <a href=#12 id=12 data-nosnippet>12</a>	<span class="doccomment">/// Creates a task from a future and a priority.
 <a href=#13 id=13 data-nosnippet>13</a>	///
 <a href=#14 id=14 data-nosnippet>14</a>	/// ## Parameters
 <a href=#15 id=15 data-nosnippet>15</a>	///
 <a href=#16 id=16 data-nosnippet>16</a>	/// * `Operation` - The future to execute.
 <a href=#17 id=17 data-nosnippet>17</a>	/// * `Priority` - The priority for this task.
-<a href=#18 id=18 data-nosnippet>18</a>	</span><span class="kw">pub fn </span>Create&lt;F&gt;(Operation:F, Priority:Priority::Enum) -&gt; <span class="self">Self
+<a href=#18 id=18 data-nosnippet>18</a>	</span><span class="kw">pub fn </span>Create&lt;F&gt;(Operation:F, Priority:Priority::TaskPriorityEnum) -&gt; <span class="self">Self
 <a href=#19 id=19 data-nosnippet>19</a>	</span><span class="kw">where
 <a href=#20 id=20 data-nosnippet>20</a>		</span>F: Future&lt;Output = ()&gt; + Send + <span class="lifetime">'static</span>, {
 <a href=#21 id=21 data-nosnippet>21</a>		<span class="self">Self </span>{ Operation:Box::pin(Operation), Priority }
@@ -24,5 +24,5 @@
 <a href=#24 id=24 data-nosnippet>24</a>
 <a href=#25 id=25 data-nosnippet>25</a><span class="kw">use </span>std::future::Future;
 <a href=#26 id=26 data-nosnippet>26</a>
-<a href=#27 id=27 data-nosnippet>27</a><span class="kw">use super</span>::{Priority, Struct};
+<a href=#27 id=27 data-nosnippet>27</a><span class="kw">use super</span>::{Priority, EchoTaskRow};
 </code></pre></div></section></main></body></html>

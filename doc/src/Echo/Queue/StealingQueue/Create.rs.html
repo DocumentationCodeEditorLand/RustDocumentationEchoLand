@@ -10,7 +10,7 @@
 <a href=#10 id=10 data-nosnippet>10</a>//!
 <a href=#11 id=11 data-nosnippet>11</a>//! - The shared half is behind one `Arc`.
 <a href=#12 id=12 data-nosnippet>12</a>
-<a href=#13 id=13 data-nosnippet>13</a></span><span class="kw">impl</span>&lt;TTask:Prioritized::Trait&lt;Kind = Priority::Enum&gt;&gt; Struct&lt;TTask&gt; {
+<a href=#13 id=13 data-nosnippet>13</a></span><span class="kw">impl</span>&lt;TTask:Prioritized::QueuePrioritized&lt;Kind = Priority::QueuePriorityEnum&gt;&gt; QueueStealingQueue&lt;TTask&gt; {
 <a href=#14 id=14 data-nosnippet>14</a>	<span class="doccomment">/// Builds the whole queue system for `Count` workers.
 <a href=#15 id=15 data-nosnippet>15</a>	///
 <a href=#16 id=16 data-nosnippet>16</a>	/// ## Parameters
@@ -20,7 +20,7 @@
 <a href=#20 id=20 data-nosnippet>20</a>	/// ## Returns
 <a href=#21 id=21 data-nosnippet>21</a>	///
 <a href=#22 id=22 data-nosnippet>22</a>	/// The public handle and one `Context` per worker, in index order.
-<a href=#23 id=23 data-nosnippet>23</a>	</span><span class="kw">pub fn </span>Create(Count:usize) -&gt; (<span class="self">Self</span>, Vec&lt;Context::Struct&lt;TTask&gt;&gt;) {
+<a href=#23 id=23 data-nosnippet>23</a>	</span><span class="kw">pub fn </span>Create(Count:usize) -&gt; (<span class="self">Self</span>, Vec&lt;Context::StealingQueueContextRow&lt;TTask&gt;&gt;) {
 <a href=#24 id=24 data-nosnippet>24</a>		<span class="kw">let </span><span class="kw-2">mut </span>High:Vec&lt;Worker&lt;TTask&gt;&gt; = Vec::with_capacity(Count);
 <a href=#25 id=25 data-nosnippet>25</a>
 <a href=#26 id=26 data-nosnippet>26</a>		<span class="kw">let </span><span class="kw-2">mut </span>Normal:Vec&lt;Worker&lt;TTask&gt;&gt; = Vec::with_capacity(Count);
@@ -66,7 +66,7 @@
 <a href=#66 id=66 data-nosnippet>66</a>			.collect();
 <a href=#67 id=67 data-nosnippet>67</a>
 <a href=#68 id=68 data-nosnippet>68</a>		<span class="comment">// Bundle the shared half behind one `Arc`.
-<a href=#69 id=69 data-nosnippet>69</a>		</span><span class="kw">let </span>Share = Arc::new(Share::Struct {
+<a href=#69 id=69 data-nosnippet>69</a>		</span><span class="kw">let </span>Share = Arc::new(Share::StealingQueueShare {
 <a href=#70 id=70 data-nosnippet>70</a>			Injector:(Injector::new(), Injector::new(), Injector::new()),
 <a href=#71 id=71 data-nosnippet>71</a>
 <a href=#72 id=72 data-nosnippet>72</a>			Stealer:(StealerHigh, StealerNormal, StealerLow),
@@ -92,7 +92,7 @@
 <a href=#92 id=92 data-nosnippet>92</a>				<span class="kw">break</span>;
 <a href=#93 id=93 data-nosnippet>93</a>			};
 <a href=#94 id=94 data-nosnippet>94</a>
-<a href=#95 id=95 data-nosnippet>95</a>			Contexts.push(Context::Struct {
+<a href=#95 id=95 data-nosnippet>95</a>			Contexts.push(Context::StealingQueueContextRow {
 <a href=#96 id=96 data-nosnippet>96</a>				Identifier,
 <a href=#97 id=97 data-nosnippet>97</a>
 <a href=#98 id=98 data-nosnippet>98</a>				Local:(High, Normal, Low),
@@ -113,6 +113,6 @@
 <a href=#113 id=113 data-nosnippet>113</a>	<span class="kw">super</span>::{Prioritized, Priority},
 <a href=#114 id=114 data-nosnippet>114</a>	Context,
 <a href=#115 id=115 data-nosnippet>115</a>	Share,
-<a href=#116 id=116 data-nosnippet>116</a>	Struct,
+<a href=#116 id=116 data-nosnippet>116</a>	QueueStealingQueue,
 <a href=#117 id=117 data-nosnippet>117</a>};
 </code></pre></div></section></main></body></html>

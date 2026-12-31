@@ -1,1 +1,1 @@
-window.SIDEBAR_ITEMS = {"enum":["Enum"]};
+window.SIDEBAR_ITEMS = {"enum":["TaskPriorityEnum"]};

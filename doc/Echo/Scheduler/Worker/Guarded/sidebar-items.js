@@ -1,1 +1,1 @@
-window.SIDEBAR_ITEMS = {"mod":["ImplFuture"],"struct":["Struct"]};
+window.SIDEBAR_ITEMS = {"mod":["ImplFuture"],"struct":["WorkerGuarded"]};
