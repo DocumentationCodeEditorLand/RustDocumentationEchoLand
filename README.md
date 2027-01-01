@@ -1,4 +1,4 @@
-# [Echo][Echo] 📣 - Rust documentation
+# [`Echo`][Echo] 📣 - Rust documentation
 
 The generated `rustdoc` tree for the [`Echo`][Echo] 📣 Element of
 [Land][Land] 🏞️, published as its API reference.
